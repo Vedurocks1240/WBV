@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Back Vedu</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: #0f0f0f;
+      font-family: 'Orbitron', sans-serif;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 3em;
+      background: linear-gradient(90deg, #00ffea, #00ff00, #ff6600);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: neonGlow 2s ease-in-out infinite alternate;
+      margin: 0.5em 0;
+    }
+
+    p {
+      font-size: 1.5em;
+      color: #ffffff;
+      text-shadow: 0 0 10px #00ffea, 0 0 20px #00ff00, 0 0 30px #ff6600;
+      max-width: 80%;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(90deg, #00ffea, #00ff00, #ff6600);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      color: black;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #00ffea, 0 0 25px #00ff00;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px #00ffea, 0 0 40px #ff6600;
+    }
+
+    @keyframes neonGlow {
+      0% { text-shadow: 0 0 5px #00ffea, 0 0 10px #00ffea; }
+      50% { text-shadow: 0 0 20px #00ffea, 0 0 30px #00ff00, 0 0 40px #ff6600; }
+      100% { text-shadow: 0 0 10px #00ffea, 0 0 20px #00ff00, 0 0 30px #ff6600; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome back, Vedansh Jain!</h1>
+  <p id="thought"></p>
+
+  <button onclick="openLanding()">Enter Landing Page 🚀</button>
+
+  <script>
+    const thoughts = [
+      "Don’t just chase success — chase the version of yourself that can handle it.",
+      "Small steps every day lead to massive results over time.",
+      "Your mind is a garden; your thoughts are seeds. Choose wisely.",
+      "The best way to predict the future is to create it.",
+      "Courage isn’t the absence of fear — it’s taking action despite it.",
+      "Focus on progress, not perfection.",
+      "Your vibe attracts your tribe — radiate positivity.",
+      "Hustle in silence, let success make the noise.",
+      "The world changes when you change yourself.",
+      "Dream big. Start small. Act now."
+    ];
+
+    function showRandomThought() {
+      const index = Math.floor(Math.random() * thoughts.length);
+      document.getElementById('thought').textContent = thoughts[index];
+    }
+
+    function openLanding() {
+      window.open("https://vedurocks1240.github.io/Landing-Page/", "_blank");
+    }
+
+    showRandomThought();
+  </script>
+
+</body>
+</html>
